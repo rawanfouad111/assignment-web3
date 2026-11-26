@@ -1,0 +1,49 @@
+body {
+font-family: Arial;
+background-color: #eef3f8;
+text-align: center;
+}
+
+h1 {
+color: #234b70;
+}
+
+form {
+width: 70%;
+margin: auto;
+background-color: white;
+padding: 20px;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+}
+
+td {
+padding: 12px;
+border: 1px solid #aaa;
+text-align: left;
+}
+
+td:first-child {
+background-color: #e5edf5;
+font-weight: bold;
+width: 30%;
+}
+
+input, select, textarea {
+padding: 8px;
+}
+
+input[type=“submit”] {
+background-color: #245b86;
+color: white;
+cursor: pointer;
+}
+
+input[type=“reset”] {
+background-color: gray;
+color: white;
+cursor: pointer;
+}
